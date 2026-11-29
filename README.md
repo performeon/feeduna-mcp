@@ -4,7 +4,7 @@ Collect feedback on the exact feature, AI answer, or data result a customer saw.
 Your team can review the report in Feeduna and send it to Linear.
 
 [Try the demo](https://app.feeduna.com/demo?example=data-result) ·
-[Start a 14-day trial](https://app.feeduna.com/billing?intent=trial&flow=data-result) ·
+[Start a 14-day trial](https://app.feeduna.com/billing?intent=trial&flow=data-result&from=mcp) ·
 [Open API and MCP settings](https://app.feeduna.com/review?view=setup#api-and-mcp)
 
 [Connect Codex CLI directly](#connect-codex-cli-directly) ·
