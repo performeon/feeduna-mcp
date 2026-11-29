@@ -265,7 +265,7 @@ https://app.feeduna.com/docs for the request schema and examples.
 
 ## Trial and pricing
 
-[Start a 14-day free trial](https://app.feeduna.com/billing?intent=trial&flow=data-result).
+[Start a 14-day free trial](https://app.feeduna.com/billing?intent=trial&flow=data-result&from=mcp).
 Feeduna invoices and charges €25 per month plus applicable VAT. The USD price is
 an estimate. [Check pricing and availability for your billing country](https://app.feeduna.com/pricing#billing-countries).
 The connector licence covers the connector source.
