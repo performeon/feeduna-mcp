@@ -11,8 +11,10 @@ Your team can review the report in Feeduna and send it to Linear.
 [Connect Claude Code directly](#connect-claude-code-directly) ·
 [Install the local MCP bundle](#install-the-mcp-bundle)
 
-Building a usage dashboard? [See how a customer flags an API charge and your team sends it to Linear](https://app.feeduna.com/guides/api-usage-feedback).
-The example runs in your browser before you create a key.
+Building a usage dashboard? [Try the API-charge demo without an account](https://app.feeduna.com/demo?example=usage#customer-title)
+or [get the code for your own usage rows](https://app.feeduna.com/guides/api-usage-feedback).
+
+[![A sample $0.92 API charge beside a Linear draft carrying its event, month, and price ID](https://app.feeduna.com/brand/feeduna-usage-demo-v1.png)](https://app.feeduna.com/demo?example=usage#customer-title)
 
 Start with a key that can read installation instructions. You can grant access
 to read, export, or submit feedback when your tool needs it.
