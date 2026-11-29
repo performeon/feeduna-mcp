@@ -16,6 +16,9 @@ or [get the code for your own usage rows](https://app.feeduna.com/guides/api-usa
 
 [![A sample $0.92 API charge beside a Linear draft carrying its event, month, and price ID](https://app.feeduna.com/brand/feeduna-usage-demo-v1.png)](https://app.feeduna.com/demo?example=usage#customer-title)
 
+Building a company directory or enrichment app? [Try a correction to one record](https://app.feeduna.com/demo?example=data-record)
+or [add a report button that keeps the exact version](https://app.feeduna.com/guides/data-record-feedback#attach-record).
+
 Start with a key that can read installation instructions. You can grant access
 to read, export, or submit feedback when your tool needs it.
 
