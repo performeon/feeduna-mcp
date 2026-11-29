@@ -9,6 +9,7 @@ Your team can review the report in Feeduna and send it to Linear.
 
 [Connect Codex CLI directly](#connect-codex-cli-directly) ·
 [Connect Claude Code directly](#connect-claude-code-directly) ·
+[Connect Cursor Desktop](https://app.feeduna.com/guides/install-feeduna-mcp#cursor-mcp) ·
 [Install the local MCP bundle](#install-the-mcp-bundle)
 
 Building a usage dashboard? [Try the API-charge demo without an account](https://app.feeduna.com/demo?example=usage#customer-title)
