@@ -3,7 +3,11 @@
 Collect feedback on the exact feature, AI answer, or data result a customer saw.
 Your team can review the report in Feeduna and send it to Linear.
 
-[Try the demo](https://app.feeduna.com/demo?example=data-result&from=mcp) ·
+[Try a sample in your MCP client](https://app.feeduna.com/guides/install-feeduna-mcp#mcp-demo).
+Connect to `https://app.feeduna.com/api/mcp/demo` and run `feeduna_demo_report`
+to see one synthetic report and its example Linear draft. No account or API key is required.
+
+[Open the browser demo](https://app.feeduna.com/demo?example=data-result&from=mcp) ·
 [Start a 14-day trial](https://app.feeduna.com/billing?intent=trial&flow=data-result&from=mcp) ·
 [Open API and MCP settings](https://app.feeduna.com/review?view=setup&flow=data-result&from=mcp#api-and-mcp)
 
