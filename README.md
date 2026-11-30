@@ -223,9 +223,13 @@ The manual setup runs the copy of `src/cli.mjs` from the 0.1.5 download. The sep
 
 ## Try your first feedback report
 
-In [App setup](https://app.feeduna.com/review?view=setup), choose your app and
-select **Test my widget**. Send a report from the sample page, then open the
-labelled test report in your Feeduna inbox. This works before you edit your site.
+In [App setup](https://app.feeduna.com/review?view=setup&flow=data-result&from=mcp),
+add or choose your app and select **Test my widget**. Choose **Try your widget
+here** to run a sample that stays in your browser before adding a card or
+editing your site.
+
+With feedback collection enabled, use **Send feedback** on the same preview.
+The labelled test report appears in your Feeduna inbox.
 
 To collect feedback from your own users, add the snippet returned by
 `feeduna_get_setup`. Follow the [installation guide](https://app.feeduna.com/docs#install)
