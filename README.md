@@ -126,6 +126,9 @@ Share the host and the step where you got stuck in the
 
 ### Gemini CLI
 
+For a direct HTTPS connection with a `setup:read` key, follow the
+[hosted Gemini CLI setup](https://app.feeduna.com/guides/install-feeduna-mcp#gemini-mcp).
+
 With Node.js 22 or later and a supported Gemini CLI account, create an expiring
 key with `setup:read` in [API and MCP settings](https://app.feeduna.com/review?view=setup&flow=data-result&from=mcp#api-and-mcp), then install the extension:
 
