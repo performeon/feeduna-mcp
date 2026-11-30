@@ -5,7 +5,7 @@ Your team can review the report in Feeduna and send it to Linear.
 
 [Try the demo](https://app.feeduna.com/demo?example=data-result&from=mcp) ·
 [Start a 14-day trial](https://app.feeduna.com/billing?intent=trial&flow=data-result&from=mcp) ·
-[Open API and MCP settings](https://app.feeduna.com/review?view=setup#api-and-mcp)
+[Open API and MCP settings](https://app.feeduna.com/review?view=setup&flow=data-result&from=mcp#api-and-mcp)
 
 [Connect Codex CLI directly](#connect-codex-cli-directly) ·
 [Connect Claude Code directly](#connect-claude-code-directly) ·
@@ -25,7 +25,7 @@ to read, export, or submit feedback when your tool needs it.
 
 ## Connect Codex CLI directly
 
-1. Open [API and MCP settings](https://app.feeduna.com/review?view=setup#api-and-mcp),
+1. Open [API and MCP settings](https://app.feeduna.com/review?view=setup&flow=data-result&from=mcp#api-and-mcp),
    select your app or environment, and create a key with only
    **Read setup instructions** (`setup:read`).
 2. Add this entry to your user `~/.codex/config.toml`. If you already have a
@@ -48,7 +48,7 @@ for a copyable configuration and terminal instructions.
 
 ## Connect Claude Code directly
 
-1. Open [API and MCP settings](https://app.feeduna.com/review?view=setup#api-and-mcp),
+1. Open [API and MCP settings](https://app.feeduna.com/review?view=setup&flow=data-result&from=mcp#api-and-mcp),
    select your app or environment, and create a key with only
    **Read setup instructions** (`setup:read`).
 2. Open **Connect Claude Code** in the [hosted setup guide](https://app.feeduna.com/guides/install-feeduna-mcp#hosted-mcp).
@@ -59,7 +59,7 @@ for a copyable configuration and terminal instructions.
 
 The connector runs over local stdio on Node.js 22 or later.
 
-1. Open [API and MCP settings](https://app.feeduna.com/review?view=setup#api-and-mcp).
+1. Open [API and MCP settings](https://app.feeduna.com/review?view=setup&flow=data-result&from=mcp#api-and-mcp).
    Sign in if needed and select or add your app.
 2. Name the key. For the first check, keep **Read setup instructions** (`setup:read`)
    selected and leave **Read and export feedback** and **Submit new feedback**
@@ -127,7 +127,7 @@ Share the host and the step where you got stuck in the
 ### Gemini CLI
 
 With Node.js 22 or later and a supported Gemini CLI account, create an expiring
-key with `setup:read` in [API and MCP settings](https://app.feeduna.com/review?view=setup#api-and-mcp), then install the extension:
+key with `setup:read` in [API and MCP settings](https://app.feeduna.com/review?view=setup&flow=data-result&from=mcp#api-and-mcp), then install the extension:
 
 ```sh
 gemini extensions install https://github.com/performeon/feeduna-mcp
@@ -179,7 +179,7 @@ codex plugin marketplace add performeon/feeduna-mcp --ref main
 codex plugin add feeduna-setup@feeduna-tools
 ```
 
-Create an expiring `setup:read` key in [API and MCP settings](https://app.feeduna.com/review?view=setup#api-and-mcp). Use your secret
+Create an expiring `setup:read` key in [API and MCP settings](https://app.feeduna.com/review?view=setup&flow=data-result&from=mcp#api-and-mcp). Use your secret
 manager to set `FEEDUNA_API_TOKEN` in the environment that launches Codex. Open
 a new Codex session and ask it to run `feeduna_get_setup`. Confirm that the
 returned project and embed snippet match your app. The plugin exposes only the
