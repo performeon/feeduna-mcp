@@ -10,12 +10,13 @@ Your team can review the report in Feeduna and send it to Linear.
 [Connect Codex CLI directly](#connect-codex-cli-directly) ·
 [Connect Claude Code directly](#connect-claude-code-directly) ·
 [Connect Cursor Desktop](https://app.feeduna.com/guides/install-feeduna-mcp#cursor-mcp) ·
+[Connect Gemini CLI](https://app.feeduna.com/guides/install-feeduna-mcp#gemini-mcp) ·
 [Install the local MCP bundle](#install-the-mcp-bundle)
+
+[![A company search feedback example beside its Linear draft, with the exact result ID attached](https://app.feeduna.com/brand/feeduna-data-result-demo-v1.png)](https://app.feeduna.com/demo?example=data-result&from=mcp)
 
 Building a usage dashboard? [Try the API-charge demo without an account](https://app.feeduna.com/demo?example=usage#customer-title)
 or [get the code for your own usage rows](https://app.feeduna.com/guides/api-usage-feedback).
-
-[![A sample $0.92 API charge beside a Linear draft carrying its event, month, and price ID](https://app.feeduna.com/brand/feeduna-usage-demo-v1.png)](https://app.feeduna.com/demo?example=usage#customer-title)
 
 Building a company directory or enrichment app? [Try a correction to one record](https://app.feeduna.com/demo?example=data-record&from=mcp)
 or [add a report button that keeps the exact version](https://app.feeduna.com/guides/data-record-feedback#attach-record).
