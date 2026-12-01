@@ -7,6 +7,7 @@ Your team can review the report in Feeduna and send it to Linear.
 Connect to `https://app.feeduna.com/api/mcp/demo` and run `feeduna_demo_report`
 to see one synthetic report and its example Linear draft. No account or API key is required.
 
+[Run the sample in Codex CLI](#try-the-sample-in-codex-cli) ·
 [Open the browser demo](https://app.feeduna.com/demo?example=data-result&from=mcp) ·
 [Start a 14-day trial](https://app.feeduna.com/billing?intent=trial&flow=data-result&from=mcp) ·
 [Open API and MCP settings](https://app.feeduna.com/review?view=setup&flow=data-result&from=mcp#api-and-mcp)
@@ -27,6 +28,22 @@ or [add a report button that keeps the exact version](https://app.feeduna.com/gu
 
 Start with a key that can read installation instructions. You can grant access
 to read, export, or submit feedback when your tool needs it.
+
+## Try the sample in Codex CLI
+
+From a terminal with Codex CLI signed in, run this one-off sample. It uses no
+Feeduna key and leaves your Codex configuration and your working files untouched.
+
+```sh
+codex exec --ephemeral --ignore-user-config --skip-git-repo-check --sandbox read-only \
+  -c 'mcp_servers.feeduna_sample.url="https://app.feeduna.com/api/mcp/demo"' \
+  -c 'mcp_servers.feeduna_sample.enabled_tools=["feeduna_demo_report"]' \
+  -c 'mcp_servers.feeduna_sample.required=true' \
+  'Call feeduna_demo_report on feeduna_sample once with empty arguments. Use no other tools. Show the sample Linear draft and its Feeduna setup link.'
+```
+
+The sample shows a company-search report and a Linear draft. Open the returned
+setup link to add your own app and preview its widget before adding a card.
 
 ## Connect Codex CLI directly
 
