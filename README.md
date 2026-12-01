@@ -8,6 +8,7 @@ Connect to `https://app.feeduna.com/api/mcp/demo` and run `feeduna_demo_report`
 to see one synthetic report and its example Linear draft. No account or API key is required.
 
 [Run the sample in Codex CLI](#try-the-sample-in-codex-cli) ·
+[Open the sample in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522feeduna-demo%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fapp.feeduna.com%252Fapi%252Fmcp%252Fdemo%2522%257D) ·
 [Open the browser demo](https://app.feeduna.com/demo?example=data-result&from=mcp) ·
 [Start a 14-day trial](https://app.feeduna.com/billing?intent=trial&flow=data-result&from=mcp) ·
 [Open API and MCP settings](https://app.feeduna.com/review?view=setup&flow=data-result&from=mcp#api-and-mcp)
