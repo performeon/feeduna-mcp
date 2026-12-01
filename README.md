@@ -20,6 +20,9 @@ to see one synthetic report and its example Linear draft. No account or API key 
 
 [![A company search feedback example beside its Linear draft, with the exact result ID attached](https://app.feeduna.com/brand/feeduna-data-result-demo-v1.png)](https://app.feeduna.com/demo?example=data-result&from=mcp)
 
+Want to see the widget in your own app? [Try it on localhost before signing up](https://app.feeduna.com/docs#try-local)
+with the HTML or Next.js snippet. Your sample feedback and screenshots stay in the browser.
+
 Building a usage dashboard? [Try the API-charge demo without an account](https://app.feeduna.com/demo?example=usage#customer-title)
 or [get the code for your own usage rows](https://app.feeduna.com/guides/api-usage-feedback).
 
@@ -161,8 +164,8 @@ gemini extensions install https://github.com/performeon/feeduna-mcp
 Enter the key when the CLI prompts for **Feeduna setup key**. Gemini CLI stores
 this setting in the system keychain. Run `gemini mcp list`, then approve
 `feeduna_get_setup` in a Gemini session to get the instructions for your app.
-The extension uses the published 0.1.1 connector source and exposes the setup
-tool.
+The [published Gemini extension](https://github.com/performeon/feeduna-mcp/releases/tag/v0.1.2)
+exposes the setup tool.
 
 #### Manual Gemini CLI setup
 
