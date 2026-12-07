@@ -15,6 +15,7 @@ choose **Feeduna sample** (`com.feeduna.app/demo`) to try the sample without a k
 **Feeduna** (`com.feeduna.app/mcp`) to connect your own app with a Feeduna key.
 
 [Run the sample in Codex CLI](#try-the-sample-in-codex-cli) ·
+[Run the sample in Gemini CLI](#try-the-sample-in-gemini-cli) ·
 [Open the sample in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522feeduna-demo%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fapp.feeduna.com%252Fapi%252Fmcp%252Fdemo%2522%257D) ·
 [Open the browser demo](https://app.feeduna.com/demo?example=data-result&from=mcp) ·
 [Start a 14-day trial](https://app.feeduna.com/billing?intent=trial&flow=data-result&from=mcp) ·
@@ -57,6 +58,19 @@ codex exec --ephemeral --ignore-user-config --skip-git-repo-check --sandbox read
 
 The sample shows a company-search report and a Linear draft. Open the returned
 setup link to add your own app and preview its widget before adding a card.
+
+## Try the sample in Gemini CLI
+
+In a temporary folder, add the hosted sample to that folder’s Gemini settings:
+
+```sh
+gemini mcp add --scope project --transport http feeduna-demo https://app.feeduna.com/api/mcp/demo
+```
+
+Start Gemini CLI in the same folder, sign in to Gemini if needed, and ask it
+to run `feeduna_demo_report`. Approve the read if prompted. The sample returns
+a synthetic report and Linear draft without a Feeduna account or key. Follow
+the returned setup link to preview the widget for your own app.
 
 ## Connect Codex CLI directly
 
@@ -174,8 +188,9 @@ gemini extensions install https://github.com/performeon/feeduna-mcp
 Enter the key when the CLI prompts for **Feeduna setup key**. Gemini CLI stores
 this setting in the system keychain. Run `gemini mcp list`, then approve
 `feeduna_get_setup` in a Gemini session to get the instructions for your app.
-The [published Gemini extension](https://github.com/performeon/feeduna-mcp/releases/tag/v0.1.2)
-exposes the setup tool.
+The [Gemini CLI gallery listing](https://geminicli.com/extensions/?name=performeonfeeduna-mcp)
+opens the published extension for your own app. To try the sample first, use
+[the hosted sample command](#try-the-sample-in-gemini-cli).
 
 #### Manual Gemini CLI setup
 
