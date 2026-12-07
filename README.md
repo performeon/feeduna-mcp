@@ -7,6 +7,9 @@ Your team can review the report in Feeduna and send it to Linear.
 Connect to `https://app.feeduna.com/api/mcp/demo` and run `feeduna_demo_report`
 to see one synthetic report and its example Linear draft. No account or API key is required.
 
+[Send one sample issue to your Linear team](https://app.feeduna.com/go/linear-sample)
+after signing in and connecting Linear. The test is available before adding a card.
+
 In a client that browses the [MCP Registry](https://registry.modelcontextprotocol.io/?q=feeduna),
 choose **Feeduna sample** (`com.feeduna.app/demo`) to try the sample without a key. Choose
 **Feeduna** (`com.feeduna.app/mcp`) to connect your own app with a Feeduna key.
