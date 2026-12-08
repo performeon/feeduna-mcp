@@ -5,7 +5,13 @@ Your team can review the report in Feeduna and send it to Linear.
 
 [Try a sample in your MCP client](https://app.feeduna.com/guides/install-feeduna-mcp#mcp-demo).
 Connect to `https://app.feeduna.com/api/mcp/demo` and run `feeduna_demo_report`
-to see one synthetic report and its example Linear draft. No account or API key is required.
+with empty arguments to see the company-search sample and its Linear draft.
+The sample requires no Feeduna account or API key.
+
+For a company-record correction, ask your MCP client to call `feeduna_demo_report`
+with `{ "example": "company-record" }` and show `testLinearUrl`. Open that link
+to sign in, connect your Linear team, and review the same fictional correction
+before adding a card.
 
 [Send one sample issue to your Linear team](https://app.feeduna.com/go/linear-sample)
 after signing in and connecting Linear. The test is available before adding a card.
