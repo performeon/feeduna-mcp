@@ -3,6 +3,8 @@
 Collect feedback on the exact feature, AI answer, or data result a customer saw.
 Your team can review the report in Feeduna and send it to Linear.
 
+Building an AI app? [Report an answer, regenerate it, and reopen the saved version](https://app.feeduna.com/guides/ai-answer-feedback#answer-example-title). The browser demo runs without an account. You can then sign in and send that sample to your Linear team before adding a card.
+
 [Try a sample in your MCP client](https://app.feeduna.com/guides/install-feeduna-mcp#mcp-demo).
 Connect to `https://app.feeduna.com/api/mcp/demo` and run `feeduna_demo_report`
 with empty arguments to see the company-search sample and its Linear draft.
