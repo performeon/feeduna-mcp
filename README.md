@@ -72,7 +72,7 @@ setup link to add your own app and preview its widget before adding a card.
 
 ## Try the sample in Gemini CLI
 
-With Node.js 22 or later, install the [Feeduna Gemini extension v0.1.7](https://github.com/performeon/feeduna-mcp/releases/tag/v0.1.7)
+With Node.js 22 or later, install the [Feeduna Gemini extension v0.1.8](https://github.com/performeon/feeduna-mcp/releases/tag/v0.1.8)
 without a Feeduna account or key:
 
 ```sh
@@ -83,12 +83,14 @@ Using the command from the [Gemini CLI gallery](https://geminicli.com/extensions
 Press Enter at the **Feeduna setup key** prompt to leave it blank. If Gemini reports missing settings,
 you can still run the sample below.
 
-Start Gemini CLI and ask it to run `feeduna_demo_report` with empty arguments
-for a company-search report. For a company-record correction, pass
-`{"example":"company-record"}` and ask Gemini to show `testLinearUrl`. Open that
-link to sign in and review the same fictional correction with your Linear team
-before adding a card. If you already installed an older version, run
-`gemini extensions update feeduna`.
+Start Gemini CLI and ask it to run `feeduna_demo_report` with
+`{"example":"ai-answer"}`. Ask Gemini to show the original answer version,
+the Linear draft and `testLinearUrl`. Open that link to sign in and review
+the same fictional report with your Linear team before adding a card.
+
+Use `{"example":"company-record"}` for a company-record correction or empty
+arguments for a company-search report. If you already installed an older
+version, run `gemini extensions update feeduna`.
 
 ### Try the hosted sample in a temporary project
 
