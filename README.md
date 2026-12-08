@@ -34,6 +34,7 @@ choose **Feeduna sample** (`com.feeduna.app/demo`) to try the sample without a k
 
 [Run the sample in Codex CLI](#try-the-sample-in-codex-cli) ·
 [Run the sample in Gemini CLI](#try-the-sample-in-gemini-cli) ·
+[Call the sample with curl](#call-the-sample-with-curl) ·
 [Open the sample in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522feeduna-demo%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fapp.feeduna.com%252Fapi%252Fmcp%252Fdemo%2522%257D) ·
 [Open the browser demo](https://app.feeduna.com/demo?example=data-result&from=mcp) ·
 [Start a 14-day trial](https://app.feeduna.com/billing?intent=trial&flow=data-result&from=mcp) ·
@@ -116,6 +117,31 @@ a synthetic report and Linear draft without a Feeduna account or key. Open
 the returned setup link and choose **Test in Linear** to send a separate sample
 issue to your team before adding a card. Feeduna asks you to sign in, connect
 Linear, and approve the issue before it is sent.
+
+## Call the sample with curl
+
+Run one request to Feeduna’s hosted sample to see the JSON response before
+setting up an MCP client. It works without a Feeduna account or key.
+
+```sh
+curl -fsS --max-time 15 https://app.feeduna.com/api/mcp/demo \
+  -H 'Accept: application/json, text/event-stream' \
+  -H 'Content-Type: application/json' \
+  -H 'MCP-Protocol-Version: 2025-11-25' \
+  --data-binary '{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "method": "tools/call",
+    "params": {
+      "name": "feeduna_demo_report",
+      "arguments": {"example": "ai-answer"}
+    }
+  }'
+```
+
+`result.structuredContent` includes the reported answer version and a simulated
+Linear draft. Open `testLinearUrl` from that object to sign in, connect your
+Linear team, and approve one fictional issue before adding a card.
 
 ## Connect Codex CLI directly
 
