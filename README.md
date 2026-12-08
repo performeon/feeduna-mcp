@@ -59,6 +59,8 @@ or [try the same charge on the hosted MCP sample](https://app.feeduna.com/guides
 Call `feeduna_demo_report` with `{"example":"api-usage-charge"}` to see the event ID, billing month, price ID, and Linear draft.
 Open the returned `testLinearUrl` to sign in and review the issue in your Linear team before adding a card.
 [Get the code for your own usage rows](https://app.feeduna.com/guides/api-usage-feedback).
+[Try a revised monthly statement](https://app.feeduna.com/docs#monthly-usage-feedback)
+to see how a report keeps the total the customer saw after a late adjustment.
 
 Building a company directory or enrichment app? [Try a correction to one record](https://app.feeduna.com/demo?example=data-record&from=mcp)
 or [add a report button that keeps the exact version](https://app.feeduna.com/guides/data-record-feedback#attach-record).
