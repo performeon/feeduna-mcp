@@ -68,7 +68,9 @@ codex exec --ephemeral --ignore-user-config --skip-git-repo-check --sandbox read
 ```
 
 The sample shows a company-search report and a Linear draft. Open the returned
-setup link to add your own app and preview its widget before adding a card.
+setup link and choose **Test in Linear** to sign in, connect your Linear team,
+and approve a separate sample issue before adding a card. Choose **Continue
+with email** to add your own app and preview its widget.
 
 ## Try the sample in Gemini CLI
 
@@ -102,8 +104,10 @@ gemini mcp add --scope project --transport http feeduna-demo https://app.feeduna
 
 Start Gemini CLI in the same folder, sign in to Gemini if needed, and ask it
 to run `feeduna_demo_report`. Approve the read if prompted. The sample returns
-a synthetic report and Linear draft without a Feeduna account or key. Follow
-the returned setup link to preview the widget for your own app.
+a synthetic report and Linear draft without a Feeduna account or key. Open
+the returned setup link and choose **Test in Linear** to send a separate sample
+issue to your team before adding a card. Feeduna asks you to sign in, connect
+Linear, and approve the issue before it is sent.
 
 ## Connect Codex CLI directly
 
