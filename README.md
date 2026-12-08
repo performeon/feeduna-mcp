@@ -54,8 +54,11 @@ You can cover private details and mark the exact spot. The sample stays in your 
 Customize the button there, or [try it on localhost](https://app.feeduna.com/docs#try-local) with the HTML or Next.js snippet.
 To test delivery with a fictional image, [review a marked screenshot in your own Linear team before adding a card](https://app.feeduna.com/review?view=setup&flow=website-screenshot&from=linear-screenshot).
 
-Building a usage dashboard? [Try the API-charge demo without an account](https://app.feeduna.com/demo?example=usage#customer-title)
-or [get the code for your own usage rows](https://app.feeduna.com/guides/api-usage-feedback).
+Building a usage dashboard? [Try a fictional US$0.92 API charge in your browser](https://app.feeduna.com/demo?example=usage&row=evt_demo_0197)
+or [try the same charge on the hosted MCP sample](https://app.feeduna.com/guides/install-feeduna-mcp#usage-charge-sample).
+Call `feeduna_demo_report` with `{"example":"api-usage-charge"}` to see the event ID, billing month, price ID, and Linear draft.
+Open the returned `testLinearUrl` to sign in and review the issue in your Linear team before adding a card.
+[Get the code for your own usage rows](https://app.feeduna.com/guides/api-usage-feedback).
 
 Building a company directory or enrichment app? [Try a correction to one record](https://app.feeduna.com/demo?example=data-record&from=mcp)
 or [add a report button that keeps the exact version](https://app.feeduna.com/guides/data-record-feedback#attach-record).
