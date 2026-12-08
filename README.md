@@ -79,6 +79,10 @@ without a Feeduna account or key:
 gemini extensions install https://github.com/performeon/feeduna-mcp --skip-settings
 ```
 
+Using the command from the [Gemini CLI gallery](https://geminicli.com/extensions/?name=performeonfeeduna-mcp)?
+Press Enter at the **Feeduna setup key** prompt to leave it blank. If Gemini reports missing settings,
+you can still run the sample below.
+
 Start Gemini CLI and ask it to run `feeduna_demo_report` with empty arguments
 for a company-search report. For a company-record correction, pass
 `{"example":"company-record"}` and ask Gemini to show `testLinearUrl`. Open that
