@@ -3,7 +3,15 @@
 Collect feedback on the exact feature, AI answer, or data result a customer saw.
 Your team can review the report in Feeduna and send it to Linear.
 
-Building an AI app? [Report an answer, regenerate it, and reopen the saved version](https://app.feeduna.com/guides/ai-answer-feedback#answer-example-title). The browser demo runs without an account.
+When a user reports an AI answer, the Linear draft keeps the version they saw.
+[Report an answer, regenerate it, and reopen the saved version](https://app.feeduna.com/guides/ai-answer-feedback#answer-example-title) in the browser demo without an account.
+
+<details>
+<summary>See the regenerated answer and its Linear draft</summary>
+
+[![Simulated example showing a regenerated v3 answer and a Linear draft that opens the reported v2 answer](docs/ai-answer-proof.png)](https://app.feeduna.com/guides/ai-answer-feedback#answer-example-title)
+
+</details>
 
 In a client connected to the [hosted sample](https://app.feeduna.com/guides/install-feeduna-mcp#mcp-demo), call `feeduna_demo_report` with `{ "example": "ai-answer" }`. It returns the reported answer version, a fictional Linear draft, and `testLinearUrl`. Open that link to sign in and approve one test issue in your Linear team before adding a card.
 
