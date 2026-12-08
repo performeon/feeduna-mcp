@@ -80,26 +80,62 @@ const companyRecordSample = {
   testLinearUrl: `${sampleOrigin}/review?view=setup&flow=data-record&from=record-demo`,
 };
 
+const answerMessage = 'Which option works for a PO box?';
+const aiAnswerSample = {
+  report: {
+    kind: 'bug',
+    message: answerMessage,
+    expected: 'Explain which carrier accepts PO boxes.',
+    context: {
+      version: 1,
+      target: {
+        type: 'data_result', collection: 'ai.answers', id: 'ans_7f3a9c_v2', label: 'AI answer',
+        path: '/answers/ans_7f3a9c_v2',
+      },
+      page: null, release: null, dom: null, viewport: null,
+    },
+  },
+  linearDraft: {
+    title: '[Test] Shipping answer omits PO boxes',
+    description: [
+      '## Feeduna connection test',
+      'This issue uses a fictional AI answer supplied by Feeduna. You can close or delete it after confirming delivery.',
+      '',
+      '## Sample feedback',
+      `> ${answerMessage}`,
+      '',
+      '## Answer context',
+      '- Question: Can you ship to a PO box?',
+      '- Reported: We ship to street addresses via UPS and FedEx. (ans_7f3a9c_v2)',
+      '- Latest example: For PO boxes, choose USPS. UPS and FedEx require a street address. (ans_7f3a9c_v3)',
+      '- Saved-version path in the fictional app: /answers/ans_7f3a9c_v2',
+    ].join('\n'),
+  },
+  previewUrl: `${sampleOrigin}/guides/ai-answer-feedback#answer-example-title`,
+  setupWidgetUrl: `${sampleOrigin}/review?view=setup&flow=ai-answer`,
+  startTrialUrl: `${sampleOrigin}/billing?intent=trial&flow=ai-answer`,
+  testLinearUrl: `${sampleOrigin}/review?view=setup&flow=ai-answer&from=answer-demo`,
+};
+
 export function createFeedunaDemoServer() {
   const server = new McpServer({ name: 'feeduna-demo', version: '0.1.0' }, {
-    instructions: 'Read one fictional report and draft. Use its links to preview your widget or review the record sample with your own Linear team before adding a card.',
+    instructions: 'Read one fictional report and draft. Use its links to preview your widget or review the record or answer sample with your own Linear team before adding a card.',
   });
   server.registerTool('feeduna_demo_report', {
     title: 'Read a sample feedback report',
-    description: 'Read a fictional feedback report and draft. Use company-record to see a record correction and its Linear test link.',
-    inputSchema: z.strictObject({ example: z.literal('company-record').optional().describe('Omit for the company-search example.') }),
+    description: 'Read a fictional feedback report and draft. Choose company-record or ai-answer for a versioned report and Linear test link.',
+    inputSchema: z.strictObject({ example: z.enum(['company-record', 'ai-answer']).optional().describe('Omit for the company-search example.') }),
     annotations: annotations(),
   }, async ({ example }) => {
     const companyRecord = example === 'company-record';
     const flow = companyRecord ? 'data-record' : 'data-result';
-    const data = {
-      source: 'feeduna_demo',
-      synthetic: true,
+    const sample = example === 'ai-answer' ? aiAnswerSample : {
       ...(companyRecord ? companyRecordSample : companySearchSample),
       previewUrl: `${sampleOrigin}/demo?example=${flow}&from=mcp`,
       setupWidgetUrl: `${sampleOrigin}/review?view=setup&flow=${flow}&from=mcp`,
       startTrialUrl: `${sampleOrigin}/billing?intent=trial&flow=${flow}&from=mcp`,
     };
+    const data = { source: 'feeduna_demo', synthetic: true, ...sample };
     return { structuredContent: data, content: [{ type: 'text', text: JSON.stringify(data) }] };
   });
   return server;

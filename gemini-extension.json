@@ -1,7 +1,7 @@
 {
   "name": "feeduna",
-  "version": "0.1.7",
-  "description": "Try a sample feedback report and Linear draft, then get the widget snippet for your app.",
+  "version": "0.1.8",
+  "description": "Try AI-answer and data feedback samples with Linear drafts, then get the widget snippet for your app.",
   "settings": [
     {
       "name": "Feeduna setup key",
@@ -17,7 +17,7 @@
         "exec",
         "--yes",
         "--ignore-scripts",
-        "--package=https://codeload.github.com/performeon/feeduna-mcp/tar.gz/0975f8222f905f05f322ce5cb84771f20db6f59c",
+        "--package=https://codeload.github.com/performeon/feeduna-mcp/tar.gz/7f90d5e53f574b7b98751a99964e462e8ed735bc",
         "--",
         "feeduna-mcp",
         "--sample-if-unconfigured"
