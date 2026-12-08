@@ -39,10 +39,10 @@ choose **Feeduna sample** (`com.feeduna.app/demo`) to try the sample without a k
 
 [![A company search feedback example beside its Linear draft, with the exact result ID attached](https://app.feeduna.com/brand/feeduna-data-result-demo-v1.png)](https://app.feeduna.com/demo?example=data-result&from=mcp)
 
-[Customize the sample widget in your browser](https://app.feeduna.com/review/preview?sample=public&flow=data-result&from=mcp)
-before signing in. Try your label, accent color and corner, then open App setup when you're ready.
-You can also [try the widget on localhost](https://app.feeduna.com/docs#try-local) with the HTML or Next.js snippet.
-Sample feedback and screenshots stay in your browser.
+[Try a Linear draft with your own screenshot](https://app.feeduna.com/review/preview?sample=public&flow=data-result&from=mcp)
+before signing in. Open the sample widget, choose a screenshot, and select **Finish sample** to preview the draft.
+You can cover private details and mark the exact spot. The sample stays in your browser.
+Customize the button there, or [try it on localhost](https://app.feeduna.com/docs#try-local) with the HTML or Next.js snippet.
 
 Building a usage dashboard? [Try the API-charge demo without an account](https://app.feeduna.com/demo?example=usage#customer-title)
 or [get the code for your own usage rows](https://app.feeduna.com/guides/api-usage-feedback).
