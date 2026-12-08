@@ -39,6 +39,7 @@ or [get the code for your own usage rows](https://app.feeduna.com/guides/api-usa
 
 Building a company directory or enrichment app? [Try a correction to one record](https://app.feeduna.com/demo?example=data-record&from=mcp)
 or [add a report button that keeps the exact version](https://app.feeduna.com/guides/data-record-feedback#attach-record).
+After signing in and connecting Linear, you can [review and send one fictional record correction to your team before adding a card](https://app.feeduna.com/review?view=setup&flow=data-record&from=record-demo).
 
 Start with a key that can read installation instructions. You can grant access
 to read, export, or submit feedback when your tool needs it.
