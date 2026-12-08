@@ -103,8 +103,12 @@ the Linear draft and `testLinearUrl`. Open that link to sign in and review
 the same fictional report with your Linear team before adding a card.
 
 Use `{"example":"company-record"}` for a company-record correction or empty
-arguments for a company-search report. If you already installed an older
-version, run `gemini extensions update feeduna`.
+arguments for a company-search report.
+
+Already installed Feeduna? If you installed without `--ref`, run
+`gemini extensions update feeduna`. Gemini CLI 0.72.1 keeps a pinned tag when
+updating. To switch from an older pinned tag, run
+`gemini extensions uninstall feeduna`, then run the install command above.
 
 ### Try the hosted sample in a temporary project
 
