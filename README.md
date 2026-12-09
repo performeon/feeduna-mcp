@@ -33,6 +33,7 @@ choose **Feeduna sample** (`com.feeduna.app/demo`) to try the sample without a k
 **Feeduna** (`com.feeduna.app/mcp`) to connect your own app with a Feeduna key.
 
 [Run the sample in Codex CLI](#try-the-sample-in-codex-cli) ·
+[Try the sample in Claude Desktop](#try-the-sample-in-claude-desktop) ·
 [Run the sample in Gemini CLI](#try-the-sample-in-gemini-cli) ·
 [Call the sample with curl](#call-the-sample-with-curl) ·
 [Open the sample in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522feeduna-demo%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fapp.feeduna.com%252Fapi%252Fmcp%252Fdemo%2522%257D) ·
@@ -85,6 +86,18 @@ codex exec --ephemeral --ignore-user-config --skip-git-repo-check --sandbox read
 Open `testLinearUrl` to sign in, connect your Linear team and review the
 company-search issue before adding a card. Open `setupWidgetUrl` to add your
 own app and preview its widget.
+
+## Try the sample in Claude Desktop
+
+1. In Claude Desktop, open **Customize → Connectors**, then choose **+ Add → Add custom connector**.
+2. Enter `https://app.feeduna.com/api/mcp/demo`. Choose **No sign-in** and add the connector.
+3. In a new chat, choose **+ → Connectors**, enable the sample, and ask Claude to run `feeduna_demo_report`
+   and show `testLinearUrl`.
+
+The sample opens a fictional report and its Linear draft without a Feeduna account or key.
+Open `testLinearUrl` to sign in and review the issue in your Linear team before adding a card.
+See [Claude’s connector setup instructions](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)
+or [open the same sample in your browser](https://app.feeduna.com/demo?example=data-result&from=mcp).
 
 ## Try the sample in Gemini CLI
 
@@ -205,6 +218,7 @@ The connector runs over local stdio on Node.js 22 or later.
 
 Stuck getting the connector to run? [Request MCP setup help](https://app.feeduna.com/setup-help?topic=mcp).
 
+[Try the hosted Claude Desktop sample](#try-the-sample-in-claude-desktop) with no Feeduna key.
 On macOS, open the `.mcpb` file with Claude Desktop to see the install preview.
 To install from within Claude Desktop, go to **Settings → Desktop app** and select **Manage** next to
 **Extensions**, then open **Advanced settings → Install Extension…** and select
