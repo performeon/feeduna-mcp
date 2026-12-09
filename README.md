@@ -63,6 +63,10 @@ Open the returned `testLinearUrl` to sign in and review the issue in your Linear
 [Try a revised monthly statement](https://app.feeduna.com/docs#monthly-usage-feedback)
 to see how a report keeps the total the customer saw after a late adjustment.
 
+Running an API without a web app? [Send your first REST report](https://app.feeduna.com/docs#submit-api-report).
+Add your API’s HTTPS address in Feeduna and use a key scoped to **Submit new feedback**.
+Once collection is active, reports from your backend reach the same Feeduna inbox for Linear review.
+
 Building a company directory or enrichment app? [Try a correction to one record](https://app.feeduna.com/demo?example=data-record&from=mcp)
 or [add a report button that keeps the exact version](https://app.feeduna.com/guides/data-record-feedback#attach-record).
 After signing in and connecting Linear, you can [review and send one fictional record correction to your team before adding a card](https://app.feeduna.com/review?view=setup&flow=data-record&from=record-demo).
