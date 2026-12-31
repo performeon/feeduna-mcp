@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.feeduna.app/mcp",
   "title": "Feeduna",
-  "description": "Try a sample without a key, then get your widget snippet and review Linear drafts in Feeduna.",
-  "version": "0.1.8",
-  "websiteUrl": "https://app.feeduna.com/guides/install-feeduna-mcp#mcp-demo",
+  "description": "Connect your app with a Feeduna key. Use the separate Feeduna sample for key-free hosted MCP.",
+  "version": "0.1.9",
+  "websiteUrl": "https://app.feeduna.com/guides/install-feeduna-mcp#hosted-mcp",
   "repository": {
     "url": "https://github.com/performeon/feeduna-mcp",
     "source": "github"
