@@ -94,9 +94,9 @@ own app and preview its widget.
 ## Try the sample in Claude Desktop
 
 1. On the web, open [Claude Plugins](https://claude.ai/plugins) and choose **Connectors → Add → Add custom connector**.
-   In Claude Desktop, open **Customize → Connectors**, then choose **+ Add → Add custom connector**.
+   In Claude Desktop, choose **Plugins → Add → Add custom connector**.
 2. Enter `https://app.feeduna.com/api/mcp/demo`. Choose **No sign-in** and add the connector.
-3. On the web, choose **Try in chat**. In a new Desktop chat, choose **+ → Connectors** and enable the sample.
+3. On the web, choose **Try in chat**. In a new Desktop chat, choose **+ → Plugins → Connectors** and enable the sample.
    Ask Claude to run `feeduna_demo_report` and show `testLinearUrl`. Allow the sample read once if prompted.
 
 The sample opens a fictional report and its Linear draft without a Feeduna account or key.
