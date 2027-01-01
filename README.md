@@ -46,6 +46,7 @@ choose **Feeduna sample** (`com.feeduna.app/demo`) to try the sample without a k
 [Connect Claude Code directly](#connect-claude-code-directly) ·
 [Connect Cursor Desktop](https://app.feeduna.com/guides/install-feeduna-mcp#cursor-mcp) ·
 [Connect Gemini CLI](https://app.feeduna.com/guides/install-feeduna-mcp#gemini-mcp) ·
+[Connect Antigravity CLI](#connect-antigravity-cli) ·
 [Install the local MCP bundle](#install-the-mcp-bundle)
 
 [![A company search feedback example beside its Linear draft, with the exact result ID attached](https://app.feeduna.com/brand/feeduna-data-result-demo-v1.png)](https://app.feeduna.com/demo?example=data-result&from=mcp)
@@ -201,6 +202,20 @@ for a copyable configuration and terminal instructions.
 2. Open **Connect Claude Code** in the [hosted setup guide](https://app.feeduna.com/guides/install-feeduna-mcp#hosted-mcp).
    Use its copyable `.mcp.json` configuration and set the key in the environment that launches Claude Code.
 3. Ask Claude Code to call `feeduna_get_setup`. Verify the app name and origin before installing the returned snippet.
+
+## Connect Antigravity CLI
+
+Install the setup plugin from the connector checkout:
+
+```sh
+git clone --depth 1 https://github.com/performeon/feeduna-mcp.git
+agy plugin install ./feeduna-mcp/antigravity
+```
+
+In [API and MCP settings](https://app.feeduna.com/review?view=setup&flow=data-result&from=mcp#api-and-mcp),
+select your app or environment and create a key with only **Read setup instructions** (`setup:read`).
+In Antigravity, open `/plugin`, select **Feeduna**, and enter the key in the plugin's setup prompt.
+Ask Antigravity to run `feeduna_get_setup` and check the returned app name and origin before installing the widget.
 
 ## Install the MCP bundle
 
