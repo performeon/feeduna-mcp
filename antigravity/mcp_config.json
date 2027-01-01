@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "app": {
+      "serverUrl": "https://app.feeduna.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${FEEDUNA_SETUP_KEY}"
+      },
+      "enabledTools": ["feeduna_get_setup"],
+      "variables": [
+        {
+          "name": "FEEDUNA_SETUP_KEY",
+          "title": "Feeduna setup key",
+          "description": "Select your app in Feeduna and create a key with only Read setup instructions (setup:read).",
+          "link": "https://app.feeduna.com/review?view=setup&flow=data-result&from=mcp#api-and-mcp"
+        }
+      ]
+    }
+  }
+}

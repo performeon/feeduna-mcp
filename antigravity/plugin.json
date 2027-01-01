@@ -1,0 +1,11 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "feeduna-setup",
+  "displayName": "Feeduna",
+  "version": "0.1.0",
+  "description": "Get the widget install snippet for your selected Feeduna app with a setup-only key.",
+  "author": { "name": "Feeduna", "url": "https://app.feeduna.com" },
+  "homepage": "https://app.feeduna.com/guides/install-feeduna-mcp#hosted-mcp",
+  "repository": "https://github.com/performeon/feeduna-mcp",
+  "license": "MIT"
+}
