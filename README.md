@@ -225,7 +225,9 @@ Ask Antigravity to run `feeduna_get_setup` and check the returned app name and o
 
 ## Install the MCP bundle
 
-The connector runs over local stdio on Node.js 22 or later.
+You can [try the hosted Claude Desktop sample](#try-the-sample-in-claude-desktop) without a Feeduna key.
+
+The downloadable bundle runs over local stdio on Node.js 22 or later and uses a scoped Feeduna key.
 
 1. Open [API and MCP settings](https://app.feeduna.com/review?view=setup&flow=data-result&from=mcp#api-and-mcp).
    Sign in if needed and select or add your app.
@@ -245,8 +247,7 @@ The connector runs over local stdio on Node.js 22 or later.
 
 Stuck getting the connector to run? [Request MCP setup help](https://app.feeduna.com/setup-help?topic=mcp).
 
-[Try the hosted Claude Desktop sample](#try-the-sample-in-claude-desktop) with no Feeduna key.
-On macOS, open the `.mcpb` file with Claude Desktop to see the install preview.
+On macOS, open the `.mcpb` file with Claude Desktop to see the install preview for the local bundle.
 To install from within Claude Desktop, go to **Settings → Desktop app** and select **Manage** next to
 **Extensions**, then open **Advanced settings → Install Extension…** and select
 the `.mcpb` file. The app includes a Node.js runtime. See
