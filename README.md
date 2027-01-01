@@ -35,6 +35,7 @@ choose **Feeduna sample** (`com.feeduna.app/demo`) to try the sample without a k
 [Run the sample in Codex CLI](#try-the-sample-in-codex-cli) ·
 [Try the sample in Claude](#try-the-sample-in-claude-desktop) ·
 [Run the sample in Gemini CLI](#try-the-sample-in-gemini-cli) ·
+[Try the API-charge sample in Antigravity CLI](https://app.feeduna.com/guides/install-feeduna-mcp#usage-charge-sample) ·
 [Call the sample with curl](#call-the-sample-with-curl) ·
 [Open the sample in VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522feeduna-demo%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fapp.feeduna.com%252Fapi%252Fmcp%252Fdemo%2522%257D) ·
 [Open the browser demo](https://app.feeduna.com/demo?example=data-result&from=mcp) ·
