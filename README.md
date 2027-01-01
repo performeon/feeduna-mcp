@@ -54,7 +54,8 @@ choose **Feeduna sample** (`com.feeduna.app/demo`) to try the sample without a k
 [Try a Linear draft with your own screenshot](https://app.feeduna.com/review/preview?sample=public&flow=data-result&from=mcp)
 before signing in. Open the sample widget, choose a screenshot, and select **Finish sample** to preview the draft.
 You can cover private details and mark the exact spot. The sample stays in your browser.
-Customize the button there, or [try it on localhost](https://app.feeduna.com/docs#try-local) with the HTML or Next.js snippet.
+Customize the button there, [try the HTML snippet on localhost](https://app.feeduna.com/docs#try-local),
+or [add the widget to a Next.js App Router project](https://app.feeduna.com/guides/nextjs-feedback-widget).
 To test delivery with a fictional image, [review a marked screenshot in your own Linear team before adding a card](https://app.feeduna.com/review?view=setup&flow=website-screenshot&from=linear-screenshot).
 
 Building a usage dashboard? [Try a fictional US$0.92 API charge in your browser](https://app.feeduna.com/demo?example=usage&row=evt_demo_0197)
