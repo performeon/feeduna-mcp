@@ -4,7 +4,9 @@ Collect feedback on the exact feature, AI answer, or data result a customer saw.
 Your team can review the report in Feeduna and send it to Linear.
 
 When a user reports an AI answer, the Linear draft keeps the version they saw.
-[Report an answer, regenerate it, and reopen the saved version](https://app.feeduna.com/guides/ai-answer-feedback#answer-example-title) in the browser demo without an account.
+[See the finished AI-answer issue](https://app.feeduna.com/demo?example=ai-answer&view=issue)
+or [report an answer, regenerate it, and reopen the saved version](https://app.feeduna.com/guides/ai-answer-feedback#answer-example-title).
+Both examples are open without an account.
 
 <details>
 <summary>See the regenerated answer and its Linear draft</summary>
@@ -13,7 +15,7 @@ When a user reports an AI answer, the Linear draft keeps the version they saw.
 
 </details>
 
-In a client connected to the [hosted sample](https://app.feeduna.com/guides/install-feeduna-mcp#mcp-demo), call `feeduna_demo_report` with `{ "example": "ai-answer" }`. It returns the reported answer version, a fictional Linear draft, and `testLinearUrl`. Open that link to sign in and approve one test issue in your Linear team before adding a card.
+In a client connected to the [hosted sample](https://app.feeduna.com/guides/install-feeduna-mcp#mcp-demo), call `feeduna_demo_report` with `{ "example": "ai-answer" }`. It returns the reported answer version and a simulated Linear draft. Open `shareIssueUrl` to review or forward the finished example without signing in. Use `testLinearUrl` to sign in and review a test issue in your own Linear team before adding a card.
 
 [Try a sample in your MCP client](https://app.feeduna.com/guides/install-feeduna-mcp#mcp-demo).
 Connect to `https://app.feeduna.com/api/mcp/demo` and run `feeduna_demo_report`
@@ -21,11 +23,12 @@ with empty arguments to see the company-search sample and its Linear draft.
 The sample requires no Feeduna account or API key.
 
 For a company-record correction, ask your MCP client to call `feeduna_demo_report`
-with `{ "example": "company-record" }` and show `testLinearUrl`. Open that link
-to sign in, connect your Linear team, and review the same fictional correction
-before adding a card.
+with `{ "example": "company-record" }` and show `shareIssueUrl` and `testLinearUrl`.
+Open the share link to see the finished correction, or use the test link to
+review it in your own Linear team before adding a card.
 
-[Try the company-search issue in your Linear team](https://app.feeduna.com/go/linear-sample).
+[See the finished company-search issue](https://app.feeduna.com/demo?example=data-result&view=issue)
+or [try it in your Linear team](https://app.feeduna.com/go/linear-sample).
 Sign in and connect Linear to review the same region-filter request before adding a card.
 
 In a client that browses the [MCP Registry](https://registry.modelcontextprotocol.io/?q=feeduna),
@@ -62,7 +65,7 @@ To test delivery with a fictional image, [review a marked screenshot in your own
 Building a usage dashboard? [Try a fictional US$0.92 API charge in your browser](https://app.feeduna.com/demo?example=usage&row=evt_demo_0197)
 or [try the same charge on the hosted MCP sample](https://app.feeduna.com/guides/install-feeduna-mcp#usage-charge-sample).
 Call `feeduna_demo_report` with `{"example":"api-usage-charge"}` to see the event ID, billing month, price ID, and Linear draft.
-Open the returned `testLinearUrl` to sign in and review the issue in your Linear team before adding a card.
+Open `shareIssueUrl` to see the finished issue, or `testLinearUrl` to review it in your Linear team before adding a card.
 [Get the code for your own usage rows](https://app.feeduna.com/guides/api-usage-feedback).
 [Try a revised monthly statement](https://app.feeduna.com/docs#monthly-usage-feedback)
 to see how a report keeps the total the customer saw after a late adjustment.
@@ -88,12 +91,13 @@ codex exec --ephemeral --ignore-user-config --skip-git-repo-check --sandbox read
   -c 'mcp_servers.feeduna_sample.url="https://app.feeduna.com/api/mcp/demo"' \
   -c 'mcp_servers.feeduna_sample.enabled_tools=["feeduna_demo_report"]' \
   -c 'mcp_servers.feeduna_sample.required=true' \
-  'Call feeduna_demo_report on feeduna_sample once with empty arguments. Use no other tools. Show the sample Linear draft and both links: testLinearUrl and setupWidgetUrl.'
+  'Call feeduna_demo_report on feeduna_sample once with empty arguments. Use no other tools. Show the sample Linear draft and the shareIssueUrl, testLinearUrl, and setupWidgetUrl links.'
 ```
 
-Open `testLinearUrl` to sign in, connect your Linear team and review the
-company-search issue before adding a card. Open `setupWidgetUrl` to add your
-own app and preview its widget.
+Open `shareIssueUrl` to review or share the finished company-search issue without
+signing in. Use `testLinearUrl` to review the issue in your own Linear team
+before adding a card. Open `setupWidgetUrl` to add your own app and preview
+its widget.
 
 ## Try the sample in Claude Desktop
 
@@ -101,10 +105,11 @@ own app and preview its widget.
    In Claude Desktop, choose **Plugins → Add → Add custom connector**.
 2. Enter `https://app.feeduna.com/api/mcp/demo`. Choose **No sign-in** and add the connector.
 3. On the web, choose **Try in chat**. In a new Desktop chat, choose **+ → Plugins → Connectors** and enable the sample.
-   Ask Claude to run `feeduna_demo_report` and show `testLinearUrl`. Allow the sample read once if prompted.
+   Ask Claude to run `feeduna_demo_report` and show `shareIssueUrl` and `testLinearUrl`. Allow the sample read once if prompted.
 
-The sample opens a fictional report and its Linear draft without a Feeduna account or key.
-Open `testLinearUrl` to sign in and review the issue in your Linear team before adding a card.
+Open `shareIssueUrl` to see the simulated report and its finished Linear draft
+without a Feeduna account or key. Open `testLinearUrl` to review the issue in
+your own Linear team before adding a card.
 See [Claude’s connector setup instructions](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)
 or [open the same sample in your browser](https://app.feeduna.com/demo?example=data-result&from=mcp).
 
@@ -143,10 +148,11 @@ gemini mcp add --scope project --transport http feeduna-demo https://app.feeduna
 ```
 
 Start Gemini CLI in the same folder, sign in to Gemini if needed, and ask it
-to run `feeduna_demo_report` and show `testLinearUrl` and `setupWidgetUrl`.
-Approve the read if prompted. The sample returns a synthetic report and
-Linear draft without a Feeduna account or key. Open `testLinearUrl` to sign in,
-connect Linear and review that example before adding a card.
+to run `feeduna_demo_report` and show `shareIssueUrl`, `testLinearUrl`, and
+`setupWidgetUrl`. Approve the read if prompted. Open `shareIssueUrl` to see
+the simulated report and its finished Linear draft without a Feeduna account
+or key. Use `testLinearUrl` to review it in your own Linear team before adding
+a card.
 
 ## Call the sample with curl
 
@@ -170,8 +176,9 @@ curl -fsS --max-time 15 https://app.feeduna.com/api/mcp/demo \
 ```
 
 `result.structuredContent` includes the reported answer version and a simulated
-Linear draft. Open `testLinearUrl` from that object to sign in, connect your
-Linear team, and approve one fictional issue before adding a card.
+Linear draft. Open `shareIssueUrl` from that object to review or share the
+finished issue without signing in. Use `testLinearUrl` to review the same
+example in your own Linear team before adding a card.
 
 ## Connect Codex CLI directly
 
