@@ -205,11 +205,16 @@ for a copyable configuration and terminal instructions.
 
 ## Connect Antigravity CLI
 
-Install the setup plugin from the connector checkout:
+Install the setup plugin from GitHub with Antigravity CLI and Git available in your terminal:
 
 ```sh
-git clone --depth 1 https://github.com/performeon/feeduna-mcp.git
-agy plugin install ./feeduna-mcp/antigravity
+agy plugin install https://github.com/performeon/feeduna-mcp/tree/main/antigravity
+```
+
+From an existing checkout, run:
+
+```sh
+agy plugin install ./antigravity
 ```
 
 In [API and MCP settings](https://app.feeduna.com/review?view=setup&flow=data-result&from=mcp#api-and-mcp),
